@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manufacturing Details</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5efe6;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* push to top */
+}
+
+/* CARD */
+.container {
+  max-width: 650px;
+  padding: 0 50px 30px; /* removed top padding */
+  background: #ffffff;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* LOGO WRAPPER */
+.logo-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+/* LOGO */
+.logo {
+  width: 10cm;
+  height: auto;
+  display: block; /* removes inline gap */
+  margin: -100px auto; /* no top space */
+  filter: sepia(100%) hue-rotate(330deg) saturate(200%) brightness(0.4);
+}
+
+/* REGISTERED SYMBOL */
+.registered {
+  position: absolute;
+  top: 40px;
+  right: 40px;
+  font-size: 18px;
+  color: #5c4a3a;
+  font-weight: bold;
+}
+
+/* TITLE */
+h1 {
+  color: #91705a;
+  margin: 5px 0 12px; /* tight spacing */
+  letter-spacing: 1px;
+  font-size: 22px;
+}
+
+/* TEXT */
+p {
+  color: #333;
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* HIGHLIGHT */
+.highlight {
+  color: #a67c52;
+  font-weight: 600;
+}
+
+/* FSSAI SECTION */
+.fssai {
+  margin-top: 20px;
+  text-align: center;
+}
+
+/* FSSAI LOGO */
+.logo2 {
+  width: 12cm;
+  height: 2cm;
+  border: none;
+  outline: none;
+  display: block;
+  margin: 0 auto 5px;
+}
+
+/* FSSAI NUMBER */
+.fssai-number {
+  font-size: 14px;
+  color: #444;
+  letter-spacing: 1px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- LOGO WITH ® -->
+  <div class="logo-wrapper">
+    <img src="Logo.png" alt="Enamour Logo" class="logo">
+    <span class="registered">®</span>
+  </div>
+
+  <h1>Manufacturing Details</h1>
+
+  <p>
+    <!--<span class="highlight">Manufactured By:</span><br>--><br>
+    Raghuleela Innovative Technology (R & D) Center Pvt. Ltd.<br>
+    Property No. 596, Gat No. 36/2,<br>
+    At/Po Jakatwadi,<br>
+    Tal & Dist Satara,<br>
+    Maharashtra - 415002, India
+  </p>
+
+  <!-- FSSAI -->
+  <div class="fssai">
+    <img src="FSSAi.svg" alt="FSSAI Logo" class="logo2">
+    <div class="fssai-number"><b>Lic No: 10019022010732</b></div>
+  </div>
+
+</div>
+
+</body>
+</html>
